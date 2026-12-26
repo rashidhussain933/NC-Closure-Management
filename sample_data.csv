@@ -1,0 +1,3 @@
+NC ID,Location,Observation,NC Status,TPI Status,Corrective Action
+DEMO-001,Demo Site,Missing inspection record,Open,Pending,Collect inspection record
+DEMO-002,Demo Site 2,Label missing,Closed,Accepted,Label installed
